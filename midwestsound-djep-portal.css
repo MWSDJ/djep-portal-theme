@@ -4,16 +4,16 @@
 
 /* ==========================================================================
    MIDWEST SOUND DJ ENTERTAINMENT - CUSTOM DJEP CLIENT PORTAL STYLESHEET
-   Version 3.0 - Clean 4-Button Event Row & Icon-Free Plan My Event Pill
+   Version 4.0 - Updated Champagne Gold Palette (#D4AF59) Across All Elements
    ========================================================================== */
 
 :root {
   --mws-navy: #0B2239;
   --mws-navy-light: #153554;
   --mws-navy-subtle: #EDF2F7;
-  --mws-gold: #C59B47;
-  --mws-gold-hover: #B08635;
-  --mws-gold-subtle: #FBF7EE;
+  --mws-gold: #D4AF59;
+  --mws-gold-hover: #BF9942;
+  --mws-gold-subtle: #FBF8F0;
   --mws-emerald: #1E6B52;
   --mws-emerald-hover: #16523E;
   --mws-bg: #F4F6F9;
@@ -51,7 +51,7 @@ a:hover {
 }
 
 /* ==========================================================================
-   MAIN PAGE & HEADER (OPTION A: CRISP WHITE BANNER + GOLD ACCENT)
+   MAIN PAGE & HEADER (OPTION A: CRISP WHITE BANNER + CHAMPAGNE GOLD ACCENT)
    ========================================================================== */
 
 body.djep-body {
@@ -352,7 +352,7 @@ ul#djep-navigation li.selected a:visited {
   font-size: 19px;
   padding-left: 3px;
   margin-bottom: 12px;
-  box-shadow: 0 6px 18px rgba(197, 155, 71, 0.45);
+  box-shadow: 0 6px 18px rgba(212, 175, 89, 0.45);
 }
 
 .mws-placeholder-title {
@@ -388,7 +388,6 @@ ul#djep-navigation li.selected a:visited {
   gap: 6px;
 }
 
-/* Compact sizing so all 4 buttons fit cleanly side-by-side in the row */
 .djep-eventlistbox .djep-planeventbutton,
 .djep-eventlistbox .djep-eventdetailsbutton,
 .djep-eventlistbox .djep-paymentbutton,
@@ -401,7 +400,6 @@ ul#djep-navigation li.selected a:visited {
   white-space: nowrap;
 }
 
-/* Wrapped 2-line version for Dance Soundtrack Builder so it takes less horizontal width */
 .djep-eventlistbox .mws-cloned-soundtrack {
   white-space: normal !important;
   max-width: 118px;
@@ -410,7 +408,6 @@ ul#djep-navigation li.selected a:visited {
   text-align: center;
 }
 
-/* Remove line breaks DJEP puts between buttons inside the event list cell */
 .mws-event-actions-row br {
   display: none !important;
 }
@@ -499,7 +496,7 @@ p.djep-p-standard {
   display: block;
   width: 100% !important;
   background-color: var(--mws-gold-subtle);
-  border: 1px solid #E6D2A5;
+  border: 1px solid #EBD8AC;
   border-left: 4px solid var(--mws-gold);
   border-radius: 8px;
   font-weight: 600;
@@ -788,7 +785,7 @@ textarea.djep-textarea:focus,
 .djep-musicsearchform:focus {
   outline: none;
   border-color: var(--mws-gold);
-  box-shadow: 0 0 0 3px rgba(197, 155, 71, 0.18);
+  box-shadow: 0 0 0 3px rgba(212, 175, 89, 0.22);
 }
 
 textarea.djep-textarea {
